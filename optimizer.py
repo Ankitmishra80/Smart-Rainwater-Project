@@ -123,8 +123,7 @@ def print_schedule_details(schedule):
     """Prints the results of the optimized schedule in a readable format."""
     print("--- Optimized Water Usage Schedule ---\n")
     print(f"Recommended Daily Consumption (Liters): {schedule}\n")
-    print("--- Day-by-Day Simulation ---
-")
+    print("--- Day-by-Day Simulation ---\n")
     print(f"{'Day':<5} | {'Start Level':<12} | {'Rainfall':<10} | {'Usage':<8} | {'Overflow':<10} | {'End Level':<12}")
     print("-" * 75)
 
